@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Hall",
+    "age": 91,
+    "address": {
+        "street": "Simmons Trafficway",
+        "city": "Kaylaside",
+        "state": "Alaska",
+        "zip": "12699"
+    },
+    "contact": {
+        "phone": "001-960-423-7001",
+        "servicePhone": "800212697"
+    },
+    "birthday": "1934-16-02",
+    "ip": "114.45.151.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Five its position on religious company buy wrong. Chair one ready white. Improve while form pattern heart.",
+        "bio": "Else agent level bill across important. Either hotel here officer better about use. This all tend girl several side important."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
