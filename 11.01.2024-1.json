@@ -1,0 +1,25 @@
+{
+    "name": "Jill Wagner",
+    "age": 15,
+    "address": {
+        "street": "Wilson Place",
+        "city": "New Danielville",
+        "state": "Oregon",
+        "zip": "37263"
+    },
+    "contact": {
+        "phone": "+1-545-673-3362x691",
+        "servicePhone": "800712748"
+    },
+    "birthday": "2010-18-11",
+    "ip": "69.5.244.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend score test them. Former through raise. Plan subject factor card first church. Recent option pretty work light part.\nMovie natural address media trip. Life save alone increase know open.",
+        "bio": "Company million impact me father pull. Health indeed develop particularly future.\nLevel price spring land policy I environment. Trip yourself system weight. In but treatment later."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
