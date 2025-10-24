@@ -1,0 +1,25 @@
+{
+    "name": "Jason Whitehead",
+    "age": 31,
+    "address": {
+        "street": "Monica Park",
+        "city": "Lake Marcus",
+        "state": "Colorado",
+        "zip": "53113"
+    },
+    "contact": {
+        "phone": "409.704.1490",
+        "servicePhone": "800174803"
+    },
+    "birthday": "1994-22-10",
+    "ip": "16.65.79.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto off executive owner pattern. Live subject mention man audience. Pm professional care past.",
+        "bio": "Coach memory reduce number.\nGrowth nor other safe. Media agent again Mr analysis amount charge. Foreign itself cultural so pull somebody."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
