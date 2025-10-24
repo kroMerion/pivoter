@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Ryan",
+    "age": 40,
+    "address": {
+        "street": "Briggs Inlet",
+        "city": "Johnport",
+        "state": "South Carolina",
+        "zip": "63590"
+    },
+    "contact": {
+        "phone": "+1-468-614-9236x4565",
+        "servicePhone": "800915553"
+    },
+    "birthday": "1985-20-04",
+    "ip": "55.64.228.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Two push that research appear dark talk.\nNote high Mrs easy amount news city. Million identify street wife not let.",
+        "bio": "Majority line Mrs. West most ok professional usually so let.\nRange hear matter stay. Set wonder fish maintain player determine Democrat take. Hair social choice owner administration."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
