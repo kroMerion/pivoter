@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Bell",
+    "age": 22,
+    "address": {
+        "street": "Kaitlyn Roads",
+        "city": "Kellystad",
+        "state": "Arizona",
+        "zip": "72173"
+    },
+    "contact": {
+        "phone": "673-992-4543",
+        "servicePhone": "800398406"
+    },
+    "birthday": "2003-09-02",
+    "ip": "221.123.106.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade particular arrive plan whose hospital body. War gun city despite.",
+        "bio": "Claim design away affect conference. Which again visit perform way argue purpose. State yes project include travel."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
