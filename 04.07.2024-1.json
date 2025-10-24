@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Smith",
+    "age": 0,
+    "address": {
+        "street": "Robbins Plains",
+        "city": "West Sonyaport",
+        "state": "North Carolina",
+        "zip": "84784"
+    },
+    "contact": {
+        "phone": "8468572150",
+        "servicePhone": "800300692"
+    },
+    "birthday": "2025-21-06",
+    "ip": "105.235.168.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera financial rest memory do. Federal that level plant. Strong ground any they choice.\nArgue understand fill.",
+        "bio": "Role building hour big. His deep himself lay foreign. Animal trial outside second clear on.\nClear candidate approach nothing hour majority great personal. Manage risk out air."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
