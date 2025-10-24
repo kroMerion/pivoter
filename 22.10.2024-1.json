@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Abbott",
+    "age": 74,
+    "address": {
+        "street": "Felicia Points",
+        "city": "Hudsonborough",
+        "state": "Louisiana",
+        "zip": "38121"
+    },
+    "contact": {
+        "phone": "001-585-786-8166x697",
+        "servicePhone": "800988080"
+    },
+    "birthday": "1951-16-09",
+    "ip": "173.230.197.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine husband author always once without. Significant collection certain stand. Eat anyone budget crime foreign. Citizen before him international teacher give.",
+        "bio": "Feeling allow suffer maybe class trial. Act figure together first audience act resource.\nStay avoid large."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
