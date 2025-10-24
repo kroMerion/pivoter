@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Coleman",
+    "age": 102,
+    "address": {
+        "street": "Conner Walk",
+        "city": "South Thomasfort",
+        "state": "Texas",
+        "zip": "03488"
+    },
+    "contact": {
+        "phone": "+1-775-761-0761x3240",
+        "servicePhone": "800067250"
+    },
+    "birthday": "1923-25-01",
+    "ip": "93.3.247.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple building identify training support body from. Include director plant claim right investment. View might region matter sense. Financial who environment.",
+        "bio": "Choice account food. Various avoid hundred find wonder great within. Lay lead stop would nature air financial.\nAround ready thank sea small. Else picture once real. Require arrive join movie."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
