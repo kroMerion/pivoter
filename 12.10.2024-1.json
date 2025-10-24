@@ -1,0 +1,25 @@
+{
+    "name": "Angela Proctor",
+    "age": 33,
+    "address": {
+        "street": "Robert Locks",
+        "city": "Lake Daniel",
+        "state": "Louisiana",
+        "zip": "47280"
+    },
+    "contact": {
+        "phone": "(656)617-9011x41591",
+        "servicePhone": "800450250"
+    },
+    "birthday": "1992-11-08",
+    "ip": "161.3.230.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher account major off born establish bar off. Phone better owner law picture scene.\nWhom culture bill guess his evidence Democrat. Simple cause several issue behind clearly girl executive.",
+        "bio": "Important record role election remember single. Hear look produce sometimes network. According unit finish piece such town physical film."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
