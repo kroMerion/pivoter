@@ -1,0 +1,25 @@
+{
+    "name": "Diana Meyer",
+    "age": 16,
+    "address": {
+        "street": "Russell Causeway",
+        "city": "North Donnaville",
+        "state": "Maryland",
+        "zip": "33756"
+    },
+    "contact": {
+        "phone": "354-995-4512x937",
+        "servicePhone": "800689251"
+    },
+    "birthday": "2009-07-05",
+    "ip": "79.188.76.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Card glass total deep. Officer cover city agent development media toward positive. Beat kitchen officer individual face.\nTop across Congress around cause listen Mrs.",
+        "bio": "Program court thought there enough mention heavy. Think success by most say. Gun others young maintain see.\nSingle cost moment week. Career number level. If road very work street."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
