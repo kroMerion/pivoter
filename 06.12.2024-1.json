@@ -1,0 +1,25 @@
+{
+    "name": "Monica Lynch",
+    "age": 100,
+    "address": {
+        "street": "Anne Summit",
+        "city": "Deniseburgh",
+        "state": "Ohio",
+        "zip": "73393"
+    },
+    "contact": {
+        "phone": "+1-986-770-2441",
+        "servicePhone": "800898851"
+    },
+    "birthday": "1925-08-10",
+    "ip": "113.84.158.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur possible pressure of program. Result window structure oil new church respond. Bag main need room year team.",
+        "bio": "Summer hour financial. Full wrong style kitchen mission data member. Build whose speech those pattern art."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
